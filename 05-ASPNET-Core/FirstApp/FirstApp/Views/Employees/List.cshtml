@@ -1,0 +1,56 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model string
+
+<link rel="stylesheet" href="~/css/bootstrap.min.css" />
+<link rel="stylesheet" href="~/css/style.css" />
+
+<h2>@string.Format("{0} : {1}", "DeparmentName", @ViewBag.Department)</h2>
+<h2>@string.Format("{0} : {1}", "Salary ", ViewData["Salary"]=4000)</h2>
+
+<h1>Employee Data</h1>
+<h3>@Model</h3>
+
+<div class="row">
+    <div class="column">
+        <div class="card">
+            <img src="~/Images/profile.jpeg" alt="Profile Picture" />
+            <div class="container">
+                <h2>Mohamed Thabet</h2>
+                <p class="tittle">CEO &amp; Founder</p>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias nostrum quae omnis perspiciatis? Ratione, inventore. Doloribus deleniti voluptates ullam vero.</p>
+                <p>example@example.com</p>
+                <p><a href="/Employees/Details" class="button">Contact</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="card">
+            <img src="~/Images/Child.jpg" alt="Profile Picture" />
+            <div class="container">
+                <h2>Mohamed Thabet</h2>
+                <p class="tittle">Art Director</p>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias nostrum quae omnis perspiciatis? Ratione, inventore. Doloribus deleniti voluptates ullam vero.</p>
+                <p>example@example.com</p>
+                <p><a href="/Employees/Details" class="button">Contact</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="column">
+        <div class="card">
+            <img src="~/Images/Friends.png" alt="Profile Picture" />
+            <div class="container">
+                <h2>Mohamed Thabet</h2>
+                <p class="tittle">Designer</p>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Alias nostrum quae omnis perspiciatis? Ratione, inventore. Doloribus deleniti voluptates ullam vero.</p>
+                <p>example@example.com</p>
+                <p><a href="/Employees/Details" class="button">Contact</a></p>
+            </div>
+        </div>
+    </div>
+</div>
